@@ -1,0 +1,137 @@
+
+/* Main Container */
+.create-trip-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 20px;
+  background-color: #f8fbf8;
+}
+
+/* Form Card */
+.create-trip-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 35px;
+  background-color: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.create-trip-card h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #244b35;
+  margin-bottom: 10px;
+}
+
+.create-trip-card p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* Form Layout */
+.create-trip-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Labels */
+.create-trip-card label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin-top: 5px;
+}
+
+/* Input Fields */
+.create-trip-card input,
+.create-trip-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.create-trip-card input:focus,
+.create-trip-card textarea:focus {
+  border-color: #2e8b57;
+  box-shadow: 0 0 5px rgba(46, 139, 87, 0.15);
+}
+
+/* Description */
+.create-trip-card textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Image Upload */
+.create-trip-card input[type="file"] {
+  background-color: #f8fbf8;
+  cursor: pointer;
+}
+
+/* Image Preview */
+.image-preview {
+  margin-top: 10px;
+}
+
+.image-preview img {
+  width: 100%;
+  max-width: 350px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 10px auto;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Submit Button */
+.create-trip-card button {
+  margin-top: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background-color: #2e8b57;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.create-trip-card button:hover {
+  background-color: #246b43;
+  transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+  .create-trip-container {
+    padding: 30px 15px;
+  }
+
+  .create-trip-card {
+    padding: 25px 20px;
+  }
+
+  .create-trip-card h2 {
+    font-size: 24px;
+  }
+
+  .image-preview img {
+    height: 180px;
+  }
+}

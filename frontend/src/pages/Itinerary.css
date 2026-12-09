@@ -1,0 +1,159 @@
+
+.itinerary-container {
+  max-width: 900px;
+  min-height: 80vh;
+  margin: 0 auto;
+  padding: 45px 30px;
+  background-color: #f5faf7;
+}
+
+/* Page Heading */
+.itinerary-container h1 {
+  text-align: center;
+  color: #245c45;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* Activity Form */
+.itinerary-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: #fff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e8eee9;
+}
+
+.itinerary-container label {
+  font-weight: 600;
+  color: #333;
+  font-size: 15px;
+}
+
+.itinerary-container input,
+.itinerary-container textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.itinerary-container input:focus,
+.itinerary-container textarea:focus {
+  border-color: #2e8b57;
+  box-shadow: 0 0 0 2px rgba(46, 139, 87, 0.1);
+}
+
+.itinerary-container textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Add Activity Button */
+.itinerary-container form button {
+  padding: 14px;
+  margin-top: 8px;
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.itinerary-container form button:hover {
+  background-color: #246b43;
+}
+
+/* Saved Activities */
+.activities-list {
+  margin-top: 40px;
+}
+
+.activities-list h2 {
+  color: #245c45;
+  margin-bottom: 22px;
+  font-size: 25px;
+}
+
+.activity-card {
+  background: #fff;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 1px solid #e8eee9;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.1);
+}
+
+.activity-card h3 {
+  color: #2e8b57;
+  font-size: 22px;
+  margin: 0 0 18px;
+}
+
+.activity-card p {
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Delete Button - Green */
+.itinerary-container .activity-card button {
+  background-color: #2e8b57 !important;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.itinerary-container .activity-card button:hover {
+  background-color: #246b43 !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .itinerary-container {
+    padding: 25px 15px;
+  }
+
+  .itinerary-container h1 {
+    font-size: 26px;
+  }
+
+  .itinerary-container form {
+    padding: 22px 18px;
+  }
+
+  .activities-list h2 {
+    font-size: 22px;
+  }
+
+  .activity-card {
+    padding: 18px;
+  }
+
+  .activity-card h3 {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,20 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+dist-ssr/
+
+# Logs
+*.log
+backend/resetPassword.js
+# Postman workspace files
+backend/.postman/
+backend/postman/globals/
+backend/resetPassword.js
+backend/postman/**

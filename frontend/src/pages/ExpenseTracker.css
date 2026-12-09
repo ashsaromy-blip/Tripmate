@@ -1,0 +1,131 @@
+
+.expense-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.expense-container h2 {
+  text-align: center;
+  color: #4CAF50;
+  margin-bottom: 25px;
+}
+
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.expense-form label {
+  font-weight: 600;
+  color: #333;
+}
+
+.expense-form input,
+.expense-form select,
+.expense-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.expense-form input:focus,
+.expense-form select:focus,
+.expense-form textarea:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.expense-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.expense-form button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.expense-form button:hover {
+  background: #388E3C;
+}
+
+@media (max-width: 600px) {
+  .expense-container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .expense-form {
+    padding: 20px;
+  }
+}
+
+
+.budget-summary {
+  background-color: #f5f5f5;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+.budget-summary p {
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.expenses-list {
+  margin-top: 30px;
+}
+
+.expenses-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.expense-card {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.expense-card h3 {
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.expense-card p {
+  margin: 8px 0;
+}
+
+.expense-card button {
+  background-color: #2e8b57 !important;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.expense-card button:hover {
+  background-color: #246b43 !important;
+}
